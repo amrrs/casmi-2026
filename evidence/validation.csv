@@ -1,0 +1,7 @@
+panel,n,challenger,reference,delta,lower95,upper95,better,worse,drop_best_5,bootstrap_unit
+development,850,V44,V38,0.01085,0.00667,0.01554,27,9,0.00796,query
+enveda,245,V44,V38,0.00204,-0.00612,0.01224,3,2,-0.00417,query
+confirmation,600,V43,V38,0.008333,0.002874,0.014192,11,1,0.004202,scaffold
+confirmation,600,V44,V43,0.003692,0.001252,0.007105,9,6,0.000866,scaffold
+confirmation,600,V44,V38,0.012026,0.006224,0.018710,20,7,0.007925,scaffold
+confirmation,600,V46,V44,0.000000,-0.002149,0.002600,1,1,-0.000840,scaffold

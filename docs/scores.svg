@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 490" role="img" aria-labelledby="title desc">
+<title id="title">Our best private scores sat below the public leaders on the public split</title>
+<desc id="desc">38 scored entries. V23 and V24 scored 0.506 public and 0.405 private. V36, V38 and V44 reached 0.536 public but only 0.389 private. Gold started at 0.433 private.</desc>
+<rect width="880" height="490" rx="12" fill="#101f32"/>
+<g font-family="system-ui,sans-serif" font-size="13" fill="#c4d3e0">
+<text x="22" y="33" font-size="21" font-weight="700" fill="white">38 submissions · Public vs private MRR@25</text>
+<text x="22" y="60">Private ↑</text>
+<path d="M72 395 H807" stroke="#36475a"/><text x="58" y="399" text-anchor="end">0.33</text>
+<path d="M72 337.0000000000001 H807" stroke="#36475a"/><text x="58" y="341.0000000000001" text-anchor="end">0.35</text>
+<path d="M72 279.00000000000006 H807" stroke="#36475a"/><text x="58" y="283.00000000000006" text-anchor="end">0.37</text>
+<path d="M72 221 H807" stroke="#36475a"/><text x="58" y="225" text-anchor="end">0.39</text>
+<path d="M72 163.0000000000001 H807" stroke="#36475a"/><text x="58" y="167.0000000000001" text-anchor="end">0.41</text>
+<path d="M72 105.00000000000006 H807" stroke="#36475a"/><text x="58" y="109.00000000000006" text-anchor="end">0.43</text>
+<path d="M72 70 V395" stroke="#36475a"/><text x="72" y="419" text-anchor="middle">0.44</text>
+<path d="M212.0000000000001 70 V395" stroke="#36475a"/><text x="212.0000000000001" y="419" text-anchor="middle">0.46</text>
+<path d="M351.9999999999999 70 V395" stroke="#36475a"/><text x="351.9999999999999" y="419" text-anchor="middle">0.48</text>
+<path d="M492 70 V395" stroke="#36475a"/><text x="492" y="419" text-anchor="middle">0.50</text>
+<path d="M632.0000000000001 70 V395" stroke="#36475a"/><text x="632.0000000000001" y="419" text-anchor="middle">0.52</text>
+<path d="M772.0000000000002 70 V395" stroke="#36475a"/><text x="772.0000000000002" y="419" text-anchor="middle">0.54</text>
+<path d="M72 96.30000000000007 H807" stroke="#f6cf67" stroke-dasharray="5 5"/><text x="807" y="84" fill="#f6cf67" text-anchor="end">Gold boundary · 0.433</text>
+<circle cx="555.0" cy="313.8" r="4.8" fill="#91b3d3" opacity=".8"><title>v1 · 58906648 · 0.509 / 0.358</title></circle>
+<circle cx="499.0" cy="337.0" r="4.8" fill="#91b3d3" opacity=".8"><title>v2 · 59069030 · 0.501 / 0.350</title></circle>
+<circle cx="408.0" cy="342.8" r="4.8" fill="#91b3d3" opacity=".8"><title>v3 · 59069033 · 0.488 / 0.348</title></circle>
+<circle cx="485.0" cy="386.3" r="4.8" fill="#91b3d3" opacity=".8"><title>early · 59122347 · 0.499 / 0.333</title></circle>
+<circle cx="184.0" cy="328.3" r="4.8" fill="#91b3d3" opacity=".8"><title>early · 59139968 · 0.456 / 0.353</title></circle>
+<circle cx="583.0" cy="305.1" r="4.8" fill="#91b3d3" opacity=".8"><title>early · 59270167 · 0.513 / 0.361</title></circle>
+<circle cx="632.0" cy="299.3" r="4.8" fill="#91b3d3" opacity=".8"><title>early · 59345110 · 0.520 / 0.363</title></circle>
+<circle cx="527.0" cy="305.1" r="4.8" fill="#91b3d3" opacity=".8"><title>early · 59357145 · 0.505 / 0.361</title></circle>
+<circle cx="527.0" cy="305.1" r="4.8" fill="#91b3d3" opacity=".8"><title>early · 59357150 · 0.505 / 0.361</title></circle>
+<circle cx="527.0" cy="305.1" r="4.8" fill="#91b3d3" opacity=".8"><title>early · 59357218 · 0.505 / 0.361</title></circle>
+<circle cx="576.0" cy="313.8" r="4.8" fill="#91b3d3" opacity=".8"><title>V1 · 59372529 · 0.512 / 0.358</title></circle>
+<circle cx="562.0" cy="305.1" r="4.8" fill="#91b3d3" opacity=".8"><title>V3 · 59377327 · 0.510 / 0.361</title></circle>
+<circle cx="660.0" cy="299.3" r="4.8" fill="#91b3d3" opacity=".8"><title>V4 · 59405969 · 0.524 / 0.363</title></circle>
+<circle cx="457.0" cy="293.5" r="4.8" fill="#91b3d3" opacity=".8"><title>V5 · 59422878 · 0.495 / 0.365</title></circle>
+<circle cx="653.0" cy="293.5" r="4.8" fill="#91b3d3" opacity=".8"><title>V6A · 59447729 · 0.523 / 0.365</title></circle>
+<circle cx="639.0" cy="267.4" r="4.8" fill="#91b3d3" opacity=".8"><title>V6 · 59451247 · 0.521 / 0.374</title></circle>
+<circle cx="674.0" cy="258.7" r="4.8" fill="#91b3d3" opacity=".8"><title>V7 · 59452882 · 0.526 / 0.377</title></circle>
+<circle cx="660.0" cy="238.4" r="4.8" fill="#91b3d3" opacity=".8"><title>V8 · 59458377 · 0.524 / 0.384</title></circle>
+<circle cx="142.0" cy="308.0" r="4.8" fill="#91b3d3" opacity=".8"><title>V11 · 59485154 · 0.450 / 0.360</title></circle>
+<circle cx="212.0" cy="316.7" r="4.8" fill="#91b3d3" opacity=".8"><title>V13 · 59555109 · 0.460 / 0.357</title></circle>
+<circle cx="254.0" cy="319.6" r="4.8" fill="#91b3d3" opacity=".8"><title>V12B · 59555113 · 0.466 / 0.356</title></circle>
+<circle cx="212.0" cy="308.0" r="4.8" fill="#91b3d3" opacity=".8"><title>V14A · 59570843 · 0.460 / 0.360</title></circle>
+<circle cx="212.0" cy="308.0" r="4.8" fill="#91b3d3" opacity=".8"><title>V14B · 59570845 · 0.460 / 0.360</title></circle>
+<circle cx="695.0" cy="290.6" r="4.8" fill="#91b3d3" opacity=".8"><title>V12A · 59576014 · 0.529 / 0.366</title></circle>
+<circle cx="646.0" cy="270.3" r="4.8" fill="#91b3d3" opacity=".8"><title>V15 · 59587385 · 0.522 / 0.373</title></circle>
+<circle cx="737.0" cy="244.2" r="4.8" fill="#91b3d3" opacity=".8"><title>V20 · 59670530 · 0.535 / 0.382</title></circle>
+<circle cx="709.0" cy="229.7" r="4.8" fill="#91b3d3" opacity=".8"><title>V19B · 59670547 · 0.531 / 0.387</title></circle>
+<circle cx="667.0" cy="232.6" r="4.8" fill="#91b3d3" opacity=".8"><title>V21 · 59671827 · 0.525 / 0.386</title></circle>
+<circle cx="653.0" cy="203.6" r="4.8" fill="#91b3d3" opacity=".8"><title>V22 · 59693697 · 0.523 / 0.396</title></circle>
+<circle cx="534.0" cy="177.5" r="7" fill="#5ff3c4" opacity=".8"><title>V23 · 59698978 · 0.506 / 0.405</title></circle>
+<circle cx="534.0" cy="177.5" r="7" fill="#5ff3c4" opacity=".8"><title>V24 · 59700282 · 0.506 / 0.405</title></circle>
+<circle cx="520.0" cy="186.2" r="4.8" fill="#91b3d3" opacity=".8"><title>V25 · 59701895 · 0.504 / 0.402</title></circle>
+<circle cx="716.0" cy="244.2" r="4.8" fill="#91b3d3" opacity=".8"><title>V34 · 59718980 · 0.532 / 0.382</title></circle>
+<circle cx="744.0" cy="223.9" r="7" fill="#ffa288" opacity=".8"><title>V36 · 59765441 · 0.536 / 0.389</title></circle>
+<circle cx="744.0" cy="223.9" r="7" fill="#ffa288" opacity=".8"><title>V38 · 59820700 · 0.536 / 0.389</title></circle>
+<circle cx="660.0" cy="206.5" r="4.8" fill="#91b3d3" opacity=".8"><title>V40 · 59825088 · 0.524 / 0.395</title></circle>
+<circle cx="674.0" cy="215.2" r="4.8" fill="#91b3d3" opacity=".8"><title>V42 · 59826063 · 0.526 / 0.392</title></circle>
+<circle cx="744.0" cy="223.9" r="7" fill="#ffa288" opacity=".8"><title>V44 · 59876509 · 0.536 / 0.389</title></circle>
+<g font-size="15" font-weight="600"><text x="519" y="155" text-anchor="end" fill="#5ff3c4">V23 / V24 · 0.405</text><path d="M521 159 L534 177" stroke="#5ff3c4"/><text x="770" y="190" text-anchor="end" fill="#ffa288">V36 / V38 / V44 · 0.389</text><path d="M767 194 L744 224" stroke="#ffa288"/></g>
+<text x="807" y="449" text-anchor="end">Public →</text><text x="23" y="470" fill="#a0b8ce">Each point is one submission. Equal displayed scores overlap. Kaggle snapshot, 15 Dec 2026.</text></g></svg>

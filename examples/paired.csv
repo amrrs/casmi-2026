@@ -1,0 +1,9 @@
+identity,scaffold,source,instrument,availability,fold,truth,baseline,challenger
+a1,S1,bank1,target,reference,0,A,A B C,A C B
+a2,S1,bank1,target,reference,0,D,D E,E D
+a3,S2,bank2,other,structure,1,F,G F,F G
+a4,S3,bank2,other,hidden,2,H,X Y,H X
+a5,S4,bank3,target,hidden,0,I,A B,A C
+a6,S5,bank3,other,structure,1,J,K L J,K L X J
+a7,S6,bank1,target,structure,2,M,N M,N M
+a8,S7,bank2,other,hidden,0,O,P Q,P O Q

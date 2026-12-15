@@ -1,0 +1,6 @@
+# For refitting the meta-ranker on candidate scores. The audit uses only Python.
+numpy>=1.26,<3
+scipy>=1.11,<2
+pandas>=2.1,<3
+scikit-learn>=1.4,<2
+lightgbm>=4.3,<5
